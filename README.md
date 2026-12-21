@@ -33,3 +33,15 @@
 https://unlicense.org/
 
 
+---
+
+## О сборке APK (WebToApp)
+
+Сама игра написана в файле [`web/index.html`](web/index.html) и открывается в любом современном браузере.
+
+Android-версия (APK / AAB) упакована с помощью открытого инструмента [WebToApp](https://github.com/shiaho777/web-to-app) (версия 3.1.1). Экспортированный проект Android Studio лежит в папке [`android-config/`](android-config/). Хранилище ключа подписи и полный исходный код самой оболочки WebToApp в этот репозиторий не включены.
+
+
+Игра создана с помощью ИИ Gemini.
+
+
