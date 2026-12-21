@@ -11,7 +11,7 @@
 </p>
 
 <p align="center">
-  <a href="https://d.apkpure.com/b/APK/nocommerchial.busya.game2048?version=latest">
+  <a href="https://apkpure.com/busya2048-%D0%B8%D0%B3%D1%80%D0%B0/nocommerchial.busya.game2048/download">
     <img src="assets/badges/download-apkpure.svg" width="220" alt="Download on APKPure">
   </a>
 </p>
