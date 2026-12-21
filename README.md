@@ -1,5 +1,24 @@
+<p align="center">
+  <a href="https://github.com/berestnevnikolaj671-kot/Busya-2048-game/releases/download/Game/Busya2048_Game_v1.0.0_461fbff6-2895-41fc-8205-5fee4ad2b9e9.APK">
+    <img src="assets/badges/download-apk.svg" width="220" alt="Download APK">
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/berestnevnikolaj671-kot/Busya-2048-game/releases/download/Game/Busya2048_Game_v1.0.0.aab">
+    <img src="assets/badges/download-aab.svg" width="220" alt="Download AAB">
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://d.apkpure.com/b/APK/nocommerchial.busya.game2048?version=latest">
+    <img src="assets/badges/download-apkpure.svg" width="220" alt="Download on APKPure">
+  </a>
+</p>
+
 # Busya-2048-game
 Простая игра 2048 без рекламы.
+
 
 Окунитесь в эту простую игру 2048 и расслабьтесь!
 # Никакой релкамы
