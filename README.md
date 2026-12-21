@@ -16,6 +16,8 @@
   </a>
 </p>
 
+[![Get it on Orion Store](https://raw.githubusercontent.com/RookieEnough/Orion-Store/main/assets/orion-badge.png)](https://rookieenough.github.io/Orion-Data/app/?id=busya-2048-game)
+
 # Busya-2048-game
 Простая игра 2048 без рекламы.
 
